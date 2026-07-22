@@ -19,4 +19,4 @@ __pycache__/
 .idea/
 .DS_Store
 
-flights.db
+flights_warehouse.db
