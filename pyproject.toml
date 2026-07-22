@@ -12,6 +12,7 @@ dependencies = [
     "pydantic",
     "sqlalchemy",
     "psycopg2-binary",
+    "python-dotenv",
 ]
 
 [tool.hatch.build.targets.wheel]
